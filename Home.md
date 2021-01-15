@@ -4,3 +4,10 @@
 1. Cleanup — You need to stop and remove the container after your tests run.
 
 Ref at https://medium.com/@jdelucaa/integration-testing-with-docker-and-testcontainers-3e53e6f44a1b 
+
+# Some approaches
+- Unit tests
+- Integration tests
+  - With https://www.testcontainers.org/ and .NET https://github.com/HofmeisterAn/dotnet-testcontainers
+  - With `kind` https://www.praqma.com/stories/testing-kubernetes-deployments-within-ci-pipelines/
+  - With `k3d`  https://www.arrikto.com/uncategorized/k3d-github-actions-kubernetes-e2e-testing-made-easy/
