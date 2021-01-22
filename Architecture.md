@@ -5,6 +5,7 @@
 
 # Caching strategy
 - https://github.com/TinkoffCreditSystems/cachalot
+- https://danchak99.wordpress.com/enterprise-rails/chapter-19-caching-end-to-end/
 - https://medium.com/datadriveninvestor/all-things-caching-use-cases-benefits-strategies-choosing-a-caching-technology-exploring-fa6c1f2e93aa
 - http://blog.michaelhamrah.com/2012/08/effective-caching-strategies-understanding-http-fragment-and-object-caching/
 
