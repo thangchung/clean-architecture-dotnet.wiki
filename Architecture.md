@@ -3,4 +3,9 @@
 - https://github.com/madslundt/NetCoreMicroservicesSample
 - https://github.com/kgrzybek/sample-dotnet-core-cqrs-api
 
+# Caching strategy
+- https://github.com/TinkoffCreditSystems/cachalot
+- https://medium.com/datadriveninvestor/all-things-caching-use-cases-benefits-strategies-choosing-a-caching-technology-exploring-fa6c1f2e93aa
+- http://blog.michaelhamrah.com/2012/08/effective-caching-strategies-understanding-http-fragment-and-object-caching/
+
 UML tool with C4 approach: https://github.com/plantuml-stdlib/C4-PlantUML
