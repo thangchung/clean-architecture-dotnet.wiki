@@ -3,6 +3,9 @@
 - https://github.com/madslundt/NetCoreMicroservicesSample
 - https://github.com/kgrzybek/sample-dotnet-core-cqrs-api
 
+# SoC on Controller
+- Investigate [ApiEndpoints](https://github.com/ardalis/ApiEndpoints) and [MediatR.AspNetCore.Endpoints](https://github.com/Kahbazi/MediatR.AspNetCore.Endpoints)
+
 # Caching strategy
 - https://github.com/TinkoffCreditSystems/cachalot
 - https://danchak99.wordpress.com/enterprise-rails/chapter-19-caching-end-to-end/
