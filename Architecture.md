@@ -1,6 +1,7 @@
 # Refs projects
 - https://github.com/ardalis/CleanArchitecture
 - https://github.com/madslundt/NetCoreMicroservicesSample
+- https://github.com/keremvaris/Sennedjem
 - https://github.com/kgrzybek/sample-dotnet-core-cqrs-api
 
 # SoC on Controller
