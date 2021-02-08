@@ -13,4 +13,7 @@
 - https://medium.com/datadriveninvestor/all-things-caching-use-cases-benefits-strategies-choosing-a-caching-technology-exploring-fa6c1f2e93aa
 - http://blog.michaelhamrah.com/2012/08/effective-caching-strategies-understanding-http-fragment-and-object-caching/
 
+# Source Generators for Endpoint/Controllers
+- https://github.com/edumentab/SourceGenerator-MediatR-CQRS
+
 UML tool with C4 approach: https://github.com/plantuml-stdlib/C4-PlantUML
