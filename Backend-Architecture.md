@@ -16,4 +16,7 @@
 # Source Generators for Endpoint/Controllers
 - https://github.com/edumentab/SourceGenerator-MediatR-CQRS
 
+# Managing Package Versions Centrally
+- https://stu.dev/managing-package-versions-centrally/
+
 UML tool with C4 approach: https://github.com/plantuml-stdlib/C4-PlantUML
