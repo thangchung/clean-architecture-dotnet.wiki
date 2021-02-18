@@ -1,3 +1,6 @@
+# Rust on Windows
+- https://stackoverflow.com/questions/50590700/how-do-i-install-windows-10-sdk-for-use-with-visual-studio-2017
+
 # Diesel CLI
 
 After install `cargo install diesel_cli --no-default-features --features postgres`, it might not work so that we need to do the following steps:
