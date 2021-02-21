@@ -8,3 +8,6 @@ After install `cargo install diesel_cli --no-default-features --features postgre
 - https://www.enterprisedb.com/download-postgresql-binaries, unzip and set path to this `bin` folder
 - The issue mentioned at https://github.com/diesel-rs/diesel/issues/487#issuecomment-654568069
 
+# Refs projects
+- https://github.com/steadylearner/Rust-Full-Stack
+
