@@ -9,6 +9,7 @@ After install `cargo install diesel_cli --no-default-features --features postgre
 - The issue mentioned at https://github.com/diesel-rs/diesel/issues/487#issuecomment-654568069
 
 # Refs projects
+- https://github.com/rkudryashov/graphql-rust-demo <- microservices (graphql + apollo server), test-containers
 - https://github.com/steadylearner/Rust-Full-Stack
 - https://github.com/Eraden/jirs <- learn structure
 - https://github.com/spikecodes/libreddit <- actix-web 
