@@ -4,6 +4,11 @@
 - https://github.com/keremvaris/Sennedjem
 - https://github.com/kgrzybek/sample-dotnet-core-cqrs-api
 
+# Clean Architecture
+- http://www.plainionist.net/Implementing-Clean-Architecture/
+- https://khalilstemmler.com/articles/software-design-architecture/organizing-app-logic/ and https://github.com/stemmlerjs/ddd-forum
+- https://softwareengineering.stackexchange.com/questions/357052/clean-architecture-use-case-containing-the-presenter-or-returning-data
+
 # SoC on Controller
 - Investigate [ApiEndpoints](https://github.com/ardalis/ApiEndpoints) and [MediatR.AspNetCore.Endpoints](https://github.com/Kahbazi/MediatR.AspNetCore.Endpoints)
 
