@@ -12,4 +12,5 @@ After install `cargo install diesel_cli --no-default-features --features postgre
 - https://github.com/steadylearner/Rust-Full-Stack
 - https://github.com/Eraden/jirs <- learn structure
 - https://github.com/spikecodes/libreddit <- actix-web 
+- https://github.com/jayy-lmao/rust-graphql-docker/blob/master/api/Dockerfile 
 
