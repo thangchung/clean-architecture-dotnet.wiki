@@ -5,6 +5,9 @@
 - https://github.com/dementcore/MultiTenantKit/blob/abb727c595/Core/MultiTenantKit/Core/Enumerations/Enumerations.cs
 - https://github.com/davidikin45/Autofac.AspNetCore.Extensions <= good one
 
+# SaaS features
+- https://devdojo.com/wave
+
 # Container
 - https://stackoverflow.com/questions/61344278/best-strategy-for-creating-a-child-container-or-isolated-scope-with-microsoft
 
