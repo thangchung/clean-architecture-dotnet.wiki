@@ -10,4 +10,5 @@ Ref at https://medium.com/@jdelucaa/integration-testing-with-docker-and-testcont
 - Integration tests
   - With https://www.testcontainers.org/ and .NET https://github.com/HofmeisterAn/dotnet-testcontainers
   - With `kind` https://www.praqma.com/stories/testing-kubernetes-deployments-within-ci-pipelines/
+    - `kind`: https://radu-matei.com/blog/kubernetes-e2e-github-actions/
   - With `k3d`  https://www.arrikto.com/uncategorized/k3d-github-actions-kubernetes-e2e-testing-made-easy/
