@@ -1,0 +1,1 @@
+- Reduce and optimize Blazor WASM: http://www.michielpost.nl/posts/reducing-blazor-webassembly-download-size
