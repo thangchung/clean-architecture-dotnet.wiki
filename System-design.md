@@ -1,0 +1,1 @@
+- To achieve `durability` and `redundancy`, we need to have an append-only system
