@@ -3,10 +3,25 @@
 - We would like to port some of the functionality of [backpack](https://backpackforlaravel.com/docs/4.1/getting-started-basics) (its demo at https://demo.backpackforlaravel.com/) which included `basic CRUD`, `authentication management`, `CMS`, `menu`, and `news`
 - Basic authentication and authorization can be found at
   - https://github.com/DmitrySikorsky/AspNetCoreCustomUserManager
+  - .NET
+    - https://github.com/JonPSmith/PermissionAccessControl2
+    - https://github.com/iammukeshm/JWTAuthentication.WebApi
+      - https://codewithmukesh.com/blog/permission-based-authorization-in-aspnet-core/
+      - https://codewithmukesh.com/blog/aspnet-core-api-with-jwt-authentication/
+  - Django
+    - https://github.com/djangoadvent/djangoadvent-articles/blob/master/1.2/06_object-permissions.rst
+  - Laravel
+    - https://github.com/LaravelDaily/laravel-roles-permissions-manager
+    - https://github.com/Laravel-Backpack/PermissionManager
+    - https://github.com/spatie/laravel-permission
+    - https://github.com/Zizaco/entrust
   - 
 
 ## Multi-tenancy functionality
 - We would like to investigate and design multiple brands for the store app. See https://github.com/spree/spree#key-features
+
+## Modularity
+- See how can they build the module system: https://github.com/mirumee/saleor/tree/master/saleor, and see the dashboard, look interesting as well https://demo.saleor.io/dashboard/
 
 # Multitenancy Container 
 - https://github.com/Finbuckle/Finbuckle.MultiTenant/blob/develop/docs/Authentication.md
