@@ -1,3 +1,13 @@
+# Basic functionality for the Web App & multitenancy (keep it simple, but works)
+## Basic functionality
+- We would like to port some of the functionality of [backpack](https://backpackforlaravel.com/docs/4.1/getting-started-basics) (its demo at https://demo.backpackforlaravel.com/) which included `basic CRUD`, `authentication management`, `CMS`, `menu`, and `news`
+- Basic authentication and authorization can be found at
+  - https://github.com/DmitrySikorsky/AspNetCoreCustomUserManager
+  - 
+
+## Multi-tenancy functionality
+- We would like to investigate and design multiple brands for the store app. See https://github.com/spree/spree#key-features
+
 # Multitenancy Container 
 - https://github.com/Finbuckle/Finbuckle.MultiTenant/blob/develop/docs/Authentication.md
 - https://github.com/autofac/Autofac.AspNetCore.Multitenant
