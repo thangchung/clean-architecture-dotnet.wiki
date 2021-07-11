@@ -10,21 +10,23 @@ https://giphy.com/gifs/icebreakers-unicorn-laser-ice-breakers-26vUw5sYGcqmMDoBy
 
 # Good reference
 
-Software Development Best Practices and Design Principles used:
-Clean Architecture
-Clean Code
-CQRS
-Authentication and Authorization
-Distributed caching
-Solid Principles
-Separate ReadOnly and Write DbContext
-Separate ReadOnly and Write Repository
-REST API Naming Conventions
-Use multiple environments in ASP.NET Core (Development, Production,Staging, etc)
-Modular Design
-Custom Exceptions
-Custom Exception Handling
-PipelineBehavior for Validation and Performance tracking.
+* Software Development Best Practices and Design Principles used:
+* Clean Architecture
+* Clean Code
+* CQRS
+* Authentication and Authorization
+* Distributed caching
+* Solid Principles
+* Separate ReadOnly and Write DbContext
+* Separate ReadOnly and Write Repository
+* REST API Naming Conventions
+* Use multiple environments in ASP.NET Core (Development, Production,Staging, etc)
+* Modular Design
+* Custom Exceptions
+* Custom Exception Handling
+* PipelineBehavior for Validation and Performance tracking.
+
+And we can also see this: https://github.com/staart/api#-features
 
 
 
