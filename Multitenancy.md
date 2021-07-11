@@ -15,7 +15,13 @@
     - https://github.com/Laravel-Backpack/PermissionManager
     - https://github.com/spatie/laravel-permission
     - https://github.com/Zizaco/entrust
-  - 
+  - Go
+    - https://github.com/xyproto/permissions2
+  - Nodejs
+    - https://github.com/sighupio/permission-manager
+  - Some of the differences between ACL (access control list) and ACE (access control expression)
+    - https://michaelcgood.com/expression-based-access-control/
+    - https://docs.microsoft.com/en-us/archive/msdn-magazine/2017/october/cutting-edge-policy-based-authorization-in-asp-net-core
 
 ## Multi-tenancy functionality
 - We would like to investigate and design multiple brands for the store app. See https://github.com/spree/spree#key-features
