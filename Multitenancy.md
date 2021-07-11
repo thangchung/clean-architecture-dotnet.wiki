@@ -25,6 +25,11 @@
 
 ## Multi-tenancy functionality
 - We would like to investigate and design multiple brands for the store app. See https://github.com/spree/spree#key-features
+- Some of the articles about design this kind of app
+  - https://docs.microsoft.com/en-gb/azure/architecture/multitenant-identity/
+    - https://github.com/mspnp/multitenant-saas-guidance
+  - https://stackify.com/writing-multitenant-asp-net-core-applications
+  - 
 
 ## Modularity
 - See how can they build the module system: https://github.com/mirumee/saleor/tree/master/saleor, and see the dashboard, look interesting as well https://demo.saleor.io/dashboard/
