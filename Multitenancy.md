@@ -50,3 +50,6 @@
 # Simple identity server
 - https://github.com/dotnet/aspnetcore/blob/main/src/Identity/ApiAuthorization.IdentityServer/samples/ApiAuthSample/appsettings.Development.json
 - https://github.com/dotnet/aspnetcore/blob/v5.0.1/src/Identity/ApiAuthorization.IdentityServer/samples/ApiAuthSample/Controllers/
+
+# Infrastructure
+- https://www.slideshare.net/MIchsanRahardianto/full-isolation-in-multitenant-saas-with-kubernetes-and-istio <= isolation on infrastructure with istio and gateway
