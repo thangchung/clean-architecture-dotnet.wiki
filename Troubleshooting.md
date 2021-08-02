@@ -2,6 +2,7 @@
   - Don't install `dotnet workload install microsoft-net-sdk-blazorwebassembly-aot`
   - Don't enable `<RunAOTCompilation>true</RunAOTCompilation>`
   - See at https://github.com/dotnet/runtime/issues/55676
-  Waiting for the next version to fix it
+
+  > Waiting for the next version to fix it
 
 
