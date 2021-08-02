@@ -5,4 +5,5 @@
 
   > Waiting for the next version to fix it
 
-
+- Debug `tye`
+  - Run this command `tye run -b debug`
